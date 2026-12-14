@@ -12,8 +12,8 @@ const fadeUp = {
 
 export default function Hero() {
   return (
-    <section id="find-royalties" aria-labelledby="hero-title" className="mx-auto max-w-[1296px] px-6">
-      <div className="grid items-center gap-12 pt-14 pb-16 sm:pt-20 lg:grid-cols-[1fr_minmax(0,585px)] lg:gap-16 lg:pt-24">
+    <section id="find-royalties" aria-labelledby="hero-title" className="mx-auto flex max-w-[1296px] flex-col px-6 lg:min-h-[calc(100svh-4rem)]">
+      <div className="grid flex-1 items-center gap-12 py-14 sm:py-20 lg:grid-cols-[1fr_minmax(0,585px)] lg:gap-16">
         <m.div variants={stagger} initial="hidden" animate="show" className="max-w-[560px]">
           <m.h1
             id="hero-title"
@@ -60,7 +60,7 @@ export default function Hero() {
         initial={{ opacity: 0 }}
         animate={{ opacity: 1 }}
         transition={{ duration: 0.8, delay: 0.9 }}
-        className="border-t border-line pt-8 pb-16"
+        className="border-t border-line pt-8 pb-10"
       >
         <p className="mb-5 text-xs font-medium tracking-[0.2em] text-muted uppercase">We reconcile across 200+ societies</p>
         <SocietyMarquee />
