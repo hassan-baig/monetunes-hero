@@ -18,7 +18,7 @@ export default function SocietyNode({ node, index, delay }) {
       transition={{ duration: 0.5, delay: 0.35 + index * 0.07, ease: [0.22, 1, 0.36, 1] }}
     >
       <m.span
-        className="absolute -inset-px rounded-full border border-brand shadow-[0_0_24px_-6px_rgba(214,26,56,0.55)]"
+        className="absolute -inset-px rounded-full border border-brand"
         initial={{ opacity: 0 }}
         animate={{ opacity: [0, 0, 1, 1, 0] }}
         transition={{ duration: CYCLE, times: [0, 0.19, 0.23, 0.36, 0.55], repeat: Infinity, delay: 1.2 + delay }}

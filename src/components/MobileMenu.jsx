@@ -29,7 +29,7 @@ export default function MobileMenu({ onClose }) {
           </m.li>
         ))}
         <m.li variants={item} className="mt-6 grid grid-cols-2 gap-3 font-semibold">
-          <a href={`${APP}/login`} className="rounded-md border border-line py-3 text-center">
+          <a href={`${APP}/login`} className="rounded-md border border-edge py-3 text-center">
             Sign in
           </a>
           <button className="rounded-md bg-brand py-3">Book a demo</button>

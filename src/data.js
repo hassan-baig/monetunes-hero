@@ -15,12 +15,12 @@ export const navLinks = [
 export const calculatorLink = { label: 'Free Royalty Calculator', href: `${SITE}/free-royalty-calculator` }
 
 export const diagramNodes = [
-  { id: 'prs', name: 'PRS for Music', logo: logo('prs'), width: 42, x: 56, y: 55 },
-  { id: 'gema', name: 'GEMA', logo: logo('gema'), width: 31, x: 56, y: 185 },
-  { id: 'sacem', name: 'SACEM', logo: logo('sacem'), width: 55, x: 56, y: 315 },
-  { id: 'ascap', name: 'ASCAP', logo: logo('ascap'), width: 61, x: 529, y: 55 },
-  { id: 'jasrac', name: 'JASRAC', logo: logo('jasrac'), width: 61, x: 529, y: 185 },
-  { id: 'more', name: '200+ more', label: '200+', x: 529, y: 315 },
+  { id: 'prs', name: 'PRS for Music', logo: logo('prs'), width: 42, x: 53, y: 53 },
+  { id: 'gema', name: 'GEMA', logo: logo('gema'), width: 31, x: 53, y: 183 },
+  { id: 'sacem', name: 'SACEM', logo: logo('sacem'), width: 55, x: 53, y: 313 },
+  { id: 'ascap', name: 'ASCAP', logo: logo('ascap'), width: 61, x: 528, y: 53 },
+  { id: 'jasrac', name: 'JASRAC', logo: logo('jasrac'), width: 61, x: 528, y: 183 },
+  { id: 'more', name: '200+ more', label: '200+', x: 528, y: 313 },
 ]
 
 export const pulseOrder = ['prs', 'jasrac', 'sacem', 'ascap', 'gema', 'more']

@@ -4,12 +4,12 @@ function LogoRow({ hidden }) {
   return (
     <ul className="flex shrink-0 items-center" aria-hidden={hidden}>
       {societies.map((society) => (
-        <li key={society.name} className="flex h-16 w-[120px] shrink-0 items-center justify-center sm:w-[172px]">
+        <li key={society.name} className="flex h-12 w-[147px] shrink-0 items-center justify-center sm:h-16 sm:w-[176px]">
           <img
             src={society.src}
             alt={hidden ? '' : `${society.name} logo`}
-            style={{ height: society.height }}
-            className="w-auto opacity-60 transition-opacity duration-300 hover:opacity-100"
+            style={{ '--h': `${society.height}px` }}
+            className="h-[calc(var(--h)*0.72)] w-auto opacity-70 sm:h-(--h) transition-opacity duration-300 hover:opacity-100"
             loading="lazy"
           />
         </li>

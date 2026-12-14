@@ -9,7 +9,7 @@ const center = { x: WIDTH / 2, y: HEIGHT / 2 }
 
 function lineTo(node) {
   const side = node.x < center.x ? -1 : 1
-  const x1 = center.x + side * (TILE / 2 + 8)
+  const x1 = center.x + side * (TILE / 2 + 2)
   const y1 = center.y + (node.y - center.y) * 0.3
   const dx = node.x - x1
   const dy = node.y - y1
@@ -49,7 +49,12 @@ export default function NetworkDiagram() {
         animate={{ opacity: 1, scale: 1 }}
         transition={{ type: 'spring', stiffness: 160, damping: 18, delay: 0.25 }}
       >
-        <div className="grid size-full place-items-center rounded-2xl bg-brand">
+        <m.span
+          className="absolute inset-0 rounded-[20px] border-2 border-brand"
+          animate={{ opacity: [0.15, 0.9, 0.15] }}
+          transition={{ duration: STEP * 3, repeat: Infinity, ease: 'easeInOut' }}
+        />
+        <div className="absolute inset-[9%] grid place-items-center rounded-xl bg-brand">
           <img src={glyph} alt="" className="w-1/2" />
         </div>
       </m.div>
